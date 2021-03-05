@@ -1,10 +1,15 @@
-Unlisted mods
+References
+* https://docs.google.com/spreadsheets/d/1mQz7EfqzZ0amLJatudJG87HgNSeF2wu0HWgAjGTmT_c/edit?usp=sharing
+* https://docs.google.com/document/d/1VjaYF-VCjNpsLEpFUzLita5e_YYyZmJ_t8AC3iYhLtM/edit?usp=sharing
+* https://docs.google.com/document/d/1uzIydZUWAwN8MYz2eV-tDb3DomIT_DYaJvHn-4OkU2w/edit?usp=sharing
 
+
+Unlisted mods
 * RewardsSystem https://steamcommunity.com/sharedfiles/filedetails/?id=2075421598
 * Block_Utility https://steamcommunity.com/sharedfiles/filedetails/?id=2291406151
 * GV Audio https://steamcommunity.com/sharedfiles/filedetails/?id=2307858908
 * GV Ship Upgrades https://steamcommunity.com/sharedfiles/filedetails/?id=2310603673
 * Faction Territories https://steamcommunity.com/sharedfiles/filedetails/?id=2187340824
 
-Important Plugins
+Unlisted Plugins
 * Depatch for Defender and missing beacon notifications https://github.com/dorimanx/DePatch
