@@ -5,6 +5,7 @@
 * Block Changes https://docs.google.com/spreadsheets/d/1cOfg4fAn0Kg76q9gWnkT0REhwVaWfPrpBr5aVC2X9tQ/edit?usp=sharing
 * RTS Logarithmic https://docs.google.com/spreadsheets/d/1v8P--8bRldOab9VC-jduI5Mf1wblzB4E_Va27C3V-F0/edit?usp=sharing
 * GVE+ NPC Store Prices https://docs.google.com/spreadsheets/d/1Ggyc3L8-skjpOX3h3CAbT4SxTnYJzpaoWwIVpmuSvzE/edit?usp=sharing
+* Sorting Mod Instructions https://steamcommunity.com/sharedfiles/filedetails/?id=321588701
 
 ## Unlisted mods
 * RewardsSystem https://steamcommunity.com/sharedfiles/filedetails/?id=2075421598
